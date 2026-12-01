@@ -32,7 +32,8 @@ Even though older concepts may have been discussed before, **these are the only 
 ---
 
 ### Documentadas e Datas / Timestamped Proofs
-   
+   <img width="1000" height="625" alt="image" src="https://github.com/user-attachments/assets/a5c745b8-5387-47a8-895f-985295672c36" />
+
 4. <img width="1728" height="766" alt="DIREITO AUTORAL DO HOVER" src="https://github.com/user-attachments/assets/7278ef7f-440a-49b7-99ef-c7a42dce791f" />
 
 <img width="1680" height="979" alt="DIREITO AUTORAL DO HELICOPTERO" src="https://github.com/user-attachments/assets/6a5381c3-d8b0-4b1d-9764-17c2bdf5d7bf" />
